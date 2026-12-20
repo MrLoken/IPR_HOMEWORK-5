@@ -1,4 +1,3 @@
-/Users/olim/.zprofile:9: no such file or directory: /opt/homebrew/bin/brew
 # ДЗ № 5
 
 MCP-сервер для поиска аудитории клуба.
